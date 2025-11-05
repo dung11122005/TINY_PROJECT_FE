@@ -1,0 +1,213 @@
+.container {
+    padding: 24px;
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.searchSection {
+    display: flex;
+    gap: 12px;
+    flex: 1;
+}
+
+.searchInput {
+    flex: 1;
+    padding: 8px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 14px;
+    background: white;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.searchButton,
+.resetButton,
+.addButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.searchButton {
+    background: #3b82f6;
+    color: white;
+    border: none;
+}
+
+.resetButton {
+    background: white;
+    border: 1px solid #e2e8f0;
+    color: #64748b;
+}
+
+.addButton {
+    background: #3b82f6;
+    color: white;
+    border: none;
+}
+
+.tableCard {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tableHeader {
+    padding: 16px 24px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tableHeader h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 12px 24px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.table th {
+    background: #f8fafc;
+    color: #64748b;
+    font-weight: 500;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table td {
+    border-bottom: 1px solid #e2e8f0;
+    color: #1e293b;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.active {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.inactive {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.editButton,
+.deleteButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.editButton {
+    background: #e6f7ff;
+    color: #1890ff;
+}
+
+.deleteButton {
+    background: #fee2e2;
+    color: #ef4444;
+}
+
+.editButton:hover {
+    background: #bae7ff;
+    color: #096dd9;
+}
+
+.deleteButton {
+    background: #fff2f0;
+    color: #ff4d4f;
+}
+
+.deleteButton:hover {
+    background: #ffccc7;
+    color: #cf1322;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.active {
+    background: #f6ffed;
+    color: #52c41a;
+    border: 1px solid #b7eb8f;
+}
+
+.inactive {
+    background: #fff2f0;
+    color: #ff4d4f;
+    border: 1px solid #ffccc7;
+}
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.pagination select {
+    padding: 4px 8px;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.pagination span {
+    color: #64748b;
+    font-size: 14px;
+}

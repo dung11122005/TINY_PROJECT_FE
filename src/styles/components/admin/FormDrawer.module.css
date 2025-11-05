@@ -1,0 +1,253 @@
+/* FormDrawer.module.css */
+
+.customDrawer {
+    --primary-color: #1677ff;
+    --text-color: #1f2937;
+    --text-secondary: #6b7280;
+    --border-color: #e5e7eb;
+    --bg-gray: #f9fafb;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-color);
+    background: white;
+    flex-shrink: 0;
+}
+
+.headerContent {
+    flex: 1;
+}
+
+.title {
+    margin: 0 0 4px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-color);
+    line-height: 1.4;
+}
+
+.subtitle {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+.closeButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: var(--bg-gray);
+    border-radius: 6px;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-left: 12px;
+}
+
+.closeButton:hover {
+    background: #e5e7eb;
+    color: var(--text-color);
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: 24px;
+    overflow-y: auto;
+    background: #fafafa;
+}
+
+/* Form Styles */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.formRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-bottom: 6px;
+    display: block;
+}
+
+.required {
+    color: #ef4444;
+    margin-left: 2px;
+}
+
+/* Custom Input Styles */
+.formGroup :global(.ant-input),
+.formGroup :global(.ant-input-password),
+.formGroup :global(.ant-select-selector),
+.formGroup :global(.ant-input-number),
+.formGroup :global(.ant-picker) {
+    border-radius: 6px !important;
+    border: 1px solid #d1d5db !important;
+    padding: 8px 12px !important;
+    font-size: 14px !important;
+    transition: all 0.2s ease !important;
+    height: 40px !important;
+}
+
+.formGroup :global(.ant-input:focus),
+.formGroup :global(.ant-input-password:focus),
+.formGroup :global(.ant-select-focused .ant-select-selector),
+.formGroup :global(.ant-input-number:focus),
+.formGroup :global(.ant-picker:focus) {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.1) !important;
+}
+
+.formGroup :global(.ant-input::placeholder) {
+    color: #9ca3af !important;
+    font-size: 14px !important;
+}
+
+/* Select Dropdown */
+.formGroup :global(.ant-select) {
+    width: 100% !important;
+}
+
+.formGroup :global(.ant-select-selector) {
+    height: 40px !important;
+    align-items: center !important;
+}
+
+.formGroup :global(.ant-select-selection-item) {
+    line-height: 38px !important;
+    font-size: 14px !important;
+}
+
+/* Upload */
+.formGroup :global(.ant-upload-wrapper) {
+    width: 100%;
+}
+
+.formGroup :global(.ant-upload-list-item) {
+    border-radius: 6px !important;
+}
+
+/* TextArea */
+.formGroup :global(.ant-input) {
+    min-height: 40px !important;
+}
+
+.formGroup :global(.ant-input[rows]) {
+    min-height: 80px !important;
+    padding: 8px 12px !important;
+}
+
+/* Form Actions */
+.formActions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+    margin-top: 8px;
+    background: white;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.formActions :global(.ant-btn) {
+    height: 36px !important;
+    padding: 0 20px !important;
+    border-radius: 6px !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+/* Error States */
+.formGroup :global(.ant-form-item-has-error .ant-input),
+.formGroup :global(.ant-form-item-has-error .ant-select-selector) {
+    border-color: #ef4444 !important;
+}
+
+.formGroup :global(.ant-form-item-explain-error) {
+    font-size: 12px !important;
+    margin-top: 4px !important;
+}
+
+/* Upload Avatar */
+.avatarUpload {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.avatarPreview {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-gray);
+    overflow: hidden;
+}
+
+.avatarPreview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatarUploadBtn :global(.ant-upload) {
+    width: auto !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header {
+        padding: 16px 20px;
+    }
+
+    .title {
+        font-size: 16px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .formRow {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .formActions {
+        flex-direction: column-reverse;
+        padding: 16px 20px;
+    }
+
+    .formActions :global(.ant-btn) {
+        width: 100% !important;
+    }
+}

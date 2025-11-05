@@ -1,0 +1,50 @@
+.container {
+    width: 100%;
+}
+
+.label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #E1E1E1;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.input:focus {
+    border-color: #6C5CE7;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1);
+}
+
+.input::placeholder {
+    color: #999;
+}
+
+.fullWidth {
+    width: 100%;
+    box-sizing: border-box;
+    /* Đảm bảo box-sizing */
+}
+
+.error {
+    border-color: #ef4444;
+}
+
+.error:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.errorText {
+    color: #ef4444;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}

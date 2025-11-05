@@ -1,0 +1,99 @@
+/* DataTable.module.css */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    background: #f5f5f5;
+    min-height: 100vh;
+}
+
+.headerCard {
+    border-radius: 8px !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid #f0f0f0 !important;
+}
+
+.tableCard {
+    border-radius: 8px !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid #f0f0f0 !important;
+}
+
+.customToolbar {
+    display: flex;
+    gap: 8px;
+    margin-left: 8px;
+}
+
+.customTable {
+    --table-header-bg: #fafafa;
+    --table-row-hover-bg: #f5f5f5;
+}
+
+.customTable :global(.ant-table-thead > tr > th) {
+    background: var(--table-header-bg) !important;
+    font-weight: 600 !important;
+    color: #262626 !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.customTable :global(.ant-table-tbody > tr:hover > td) {
+    background: var(--table-row-hover-bg) !important;
+}
+
+.customTable :global(.ant-table-tbody > tr > td) {
+    border-bottom: 1px solid #f5f5f5 !important;
+}
+
+.paginationWrapper {
+    padding: 16px 24px;
+    border-top: 1px solid #f0f0f0;
+    background: #fafafa;
+}
+
+.paginationInfo {
+    color: #8c8c8c;
+    font-size: 14px;
+}
+
+/* Status badges - reuse existing styles */
+.status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.active {
+    background: #f6ffed;
+    color: #52c41a;
+    border: 1px solid #b7eb8f;
+}
+
+.inactive {
+    background: #fff2f0;
+    color: #ff4d4f;
+    border: 1px solid #ffccc7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .paginationWrapper {
+        padding: 12px 16px;
+    }
+
+    .paginationWrapper>div {
+        flex-direction: column;
+        gap: 12px;
+        align-items: center !important;
+    }
+}

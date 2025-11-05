@@ -1,0 +1,186 @@
+.header {
+    padding: 24px 0;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+
+.logoText {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0B132A;
+}
+
+.logo img {
+    height: 35px;
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav a {
+    color: #4F5665;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: #F53855;
+}
+
+.auth {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.signIn {
+    color: #0B132A;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.signUp {
+    padding: 13px 45px;
+    border: 1px solid #F53855;
+    border-radius: 50px;
+    color: #F53855;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.signUp:hover {
+    background: #F53855;
+    color: white;
+}
+
+@media (max-width: 960px) {
+    .nav {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth {
+        gap: 15px;
+    }
+
+    .signUp {
+        padding: 8px 20px;
+    }
+}
+
+/* ...existing CSS... */
+
+.userSection {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #4a5568;
+    font-size: 14px;
+}
+
+.userIcon {
+    font-size: 16px;
+    color: #718096;
+}
+
+.userName {
+    font-weight: 500;
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.adminLink {
+    padding: 8px 16px;
+    background: #e2e8f0;
+    color: #2d3748;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.adminLink:hover {
+    background: #cbd5e0;
+    color: #2d3748;
+}
+
+.logoutBtn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: #f56565;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.logoutBtn:hover {
+    background: #e53e3e;
+    transform: translateY(-1px);
+}
+
+/* Responsive cho user section */
+@media (max-width: 768px) {
+    .userSection {
+        gap: 8px;
+    }
+
+    .userName {
+        display: none;
+        /* Ẩn tên trên mobile */
+    }
+
+    .adminLink {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .logoutBtn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .logoutBtn span {
+        display: none;
+        /* Chỉ hiện icon trên mobile */
+    }
+}

@@ -1,0 +1,268 @@
+.pageWrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f8f8;
+}
+
+.loginWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 24px;
+}
+
+/* Input with icons */
+.inputWrapper {
+    position: relative;
+    width: 100%;
+}
+
+.inputIcon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    font-size: 20px;
+    z-index: 1;
+}
+
+.inputWrapper input {
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+}
+
+.passwordToggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: #666;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.passwordIcon {
+    font-size: 20px;
+}
+
+/* Left side - Illustration */
+.illustrationContainer {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.illustration {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Right side - Form */
+.formContainer {
+    flex: 1;
+    max-width: 480px;
+    width: 100%;
+}
+
+.loginCard {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(20, 20, 20, 0.06);
+}
+
+/* Header */
+.header {
+    text-align: left;
+    margin-bottom: 28px;
+}
+
+.welcomeText {
+    font-size: 20px;
+    color: #262626;
+    font-weight: 500;
+    margin: 0;
+}
+
+.brandName {
+    font-size: 34px;
+    color: #6C5CE7;
+    font-weight: 700;
+    margin: 6px 0 0 0;
+}
+
+/* Social Buttons */
+.socialButtons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.socialButton {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #E8E8E8;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.socialButton:hover {
+    background: #f8f8f8;
+    border-color: #d1d1d1;
+}
+
+.socialIcon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.socialText {
+    flex: 1;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 24px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #E8E8E8;
+}
+
+.divider span {
+    padding: 0 12px;
+    font-size: 13px;
+    color: #666;
+}
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.rememberForgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 0 16px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.checkbox span {
+    color: #666;
+    font-size: 14px;
+}
+
+.forgotPassword {
+    color: #6C5CE7;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.errorMessage {
+    color: #ef4444;
+    font-size: 14px;
+    margin-top: -8px;
+}
+
+/* Register link */
+.registerText {
+    text-align: center;
+    margin-top: 24px;
+    color: #666;
+    font-size: 14px;
+}
+
+.registerLink {
+    color: #6C5CE7;
+    text-decoration: none;
+    margin-left: 6px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+    .loginWrapper {
+        flex-direction: column;
+        padding: 20px;
+        gap: 32px;
+    }
+
+    .illustrationContainer {
+        max-width: 400px;
+    }
+
+    .formContainer {
+        max-width: 100%;
+    }
+
+    .header {
+        text-align: center;
+    }
+
+    .loginCard {
+        padding: 32px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .loginWrapper {
+        padding: 16px;
+    }
+
+    .illustrationContainer {
+        display: none;
+    }
+
+    .loginCard {
+        padding: 24px 20px;
+    }
+}

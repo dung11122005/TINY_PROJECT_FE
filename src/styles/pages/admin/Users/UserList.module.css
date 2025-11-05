@@ -1,0 +1,162 @@
+.userList {
+    padding: 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.header h1 {
+    font-size: 24px;
+    color: #1e293b;
+    margin: 0;
+}
+
+.addButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.addButton:hover {
+    background: #4f46e5;
+}
+
+.tableWrapper {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table th {
+    background: #f8fafc;
+    font-weight: 500;
+    color: #64748b;
+}
+
+.table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.activeStatus {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #dcfce7;
+    color: #16a34a;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.editButton,
+.deleteButton {
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.editButton {
+    background: #f1f5f9;
+    color: #6366f1;
+}
+
+.deleteButton {
+    background: #fee2e2;
+    color: #ef4444;
+}
+
+.editButton:hover {
+    background: #e2e8f0;
+}
+
+.deleteButton:hover {
+    background: #fecaca;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.active {
+    background: #dcfce7;
+    color: #059669;
+}
+
+.inactive {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.editButton,
+.deleteButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.editButton {
+    background: #f1f5f9;
+    color: #2563eb;
+}
+
+.editButton:hover {
+    background: #e2e8f0;
+}
+
+.deleteButton {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.deleteButton:hover {
+    background: #fecaca;
+}
